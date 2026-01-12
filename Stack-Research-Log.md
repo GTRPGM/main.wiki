@@ -4,7 +4,8 @@
 
 ## AI
 
--[text](https://lyeum.tistory.com/111)  |비밀번호: GTRPGM-001
+-[RAG 정리](https://lyeum.tistory.com/111)  
+ : 비밀번호: GTRPGM-001
 -
 
 ## Deploy 
