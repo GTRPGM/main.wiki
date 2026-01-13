@@ -13,4 +13,4 @@
 - 
 
 ## 기타 게임 이해 참고자료
-- https://lyeum.tistory.com/114  | 비밀번호: GTRPGM-002
+-[참고 자료모음](https://lyeum.tistory.com/114)  | 비밀번호: GTRPGM-002
