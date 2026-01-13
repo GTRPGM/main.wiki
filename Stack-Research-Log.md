@@ -4,10 +4,13 @@
 
 ## AI
 
-- [RAG 정리](https://lyeum.tistory.com/111) : 비밀번호: GTRPGM-001
+- [RAG 정리](https://lyeum.tistory.com/111) | 비밀번호: GTRPGM-001
 -
 
 ## Deploy 
 
 - 
 - 
+
+## 기타 게임 이해 참고자료
+- https://lyeum.tistory.com/114  | 비밀번호: GTRPGM-002
