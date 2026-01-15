@@ -4,10 +4,9 @@
 
 ## DB
 - [DB기초](https://lyeum.tistory.com/120)  | 비밀번호: GTRPGM-003
--
+- [Graph DB](https://lyeum.tistory.com/124)  | 비밀번호: GTRPGM-004
 
 ## AI
-
 - [RAG 정리](https://lyeum.tistory.com/111) | 비밀번호: GTRPGM-001
 -
 
